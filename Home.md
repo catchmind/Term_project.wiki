@@ -12,7 +12,7 @@ A project where you can chat and play games.
 When you log in first time, you will get the basic points.
 ***
 # Required Technology
-1. Store problems and test writers in DB
-2 .Use socket to open chat rooms and Make Game Server. 
-3. Java Script Pages to make photography
+1. Store problems and test writers in DB.
+2. Use socket to open chat rooms and Make Game Server. 
+3. Java Script Pages to make photography.
 ***
