@@ -1,9 +1,6 @@
 ## _Design_
-* Login System & Chatting Room
-* Image file draw, upload on chatting server.
-* Point System & Ranking System & Item buy for points.
-* When you log in first time, you will get the basic points.
 
+![](C:\Users\admin\Desktop\새 폴더 (2))
 ## _Contents_
 * If user first connect to server, user must sign up ID&Password. When user login, user get basic points. 
 * Server provides 'Game Room's. Each Game Rooms named different subjects.
