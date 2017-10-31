@@ -1,6 +1,6 @@
 ## _Design_
 
-![](C:\Users\admin\Desktop\새 폴더 (2))
+file:///C:/Users/admin/Desktop/%EC%83%88%20%ED%8F%B4%EB%8D%94%20(2)/n1.png
 ## _Contents_
 * If user first connect to server, user must sign up ID&Password. When user login, user get basic points. 
 * Server provides 'Game Room's. Each Game Rooms named different subjects.
